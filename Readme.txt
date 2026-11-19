@@ -8,6 +8,7 @@
 CampusNotes is a simple project designed to organize academic notes subject-wise.
 
 ## Features
+- Quick revision checklist for exam preparation
 - Subject-wise notes organization
 - Easy access to study material
 - Reusable notes template
