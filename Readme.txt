@@ -2,7 +2,7 @@ CAMPUS NOTES
 
 Welcome to Campus Notes!
 
-- Attendance: Low
+- Attendance: Improving
 - Assignments: Pending
 - Canteen: Priority
 - Exams: Stressful
