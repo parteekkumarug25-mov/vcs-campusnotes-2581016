@@ -10,3 +10,4 @@ Welcome to Campus Notes!
 - Memories: Unlimited
 
 College life is full of learning, fun and memories!
+Study hard and enjoy campus life!
